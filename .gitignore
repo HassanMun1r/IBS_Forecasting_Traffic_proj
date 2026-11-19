@@ -1,0 +1,21 @@
+# Raw DfT CSVs are 0.9-1.7 GB each, over GitHub's 100 MB limit. See data/README.md for download links.
+data/raw/*.csv
+
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.log
+~$*
