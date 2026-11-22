@@ -1,0 +1,10 @@
+,value
+rows,9116625
+distinct_collision_ids,9116625
+missing_date,8
+missing_time,8
+invalid_severity,0
+missing_police_force,0
+year_date_mismatch,0
+first_date,1979-01-01 00:00:00
+last_date,2025-12-31 00:00:00
