@@ -1,0 +1,4 @@
+series,ADF p-value,KPSS p-value
+log y,0.0,0.01
+Δ7 log y (seasonal difference),0.0,0.1
+Δ Δ7 log y,0.0,0.1

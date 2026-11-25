@@ -1,0 +1,230 @@
+date,collisions,robust_z,holiday,cause
+2015-01-02,261,-4.8,,Bank holiday / Christmas-New Year
+2015-01-17,369,4.3,,Other / unexplained
+2015-04-03,303,-7.0,Good Friday,Bank holiday / Christmas-New Year
+2015-05-25,261,-4.6,Spring Bank Holiday,Bank holiday / Christmas-New Year
+2015-12-05,325,-4.1,,Other / unexplained
+2015-12-25,180,-9.5,Christmas Day,Bank holiday / Christmas-New Year
+2015-12-27,259,10.6,,Bank holiday / Christmas-New Year
+2015-12-28,202,-5.7,Boxing Day (observed),Bank holiday / Christmas-New Year
+2016-03-28,243,-4.5,Easter Monday,Bank holiday / Christmas-New Year
+2016-05-02,272,-4.2,May Day,Bank holiday / Christmas-New Year
+2016-05-08,383,4.6,,Other / unexplained
+2016-05-30,261,-4.1,Spring Bank Holiday,Bank holiday / Christmas-New Year
+2017-01-01,242,4.7,New Year's Day,Bank holiday / Christmas-New Year
+2017-01-29,348,4.6,,Other / unexplained
+2017-03-25,419,4.2,,Other / unexplained
+2017-04-08,437,5.5,,Other / unexplained
+2017-04-09,387,5.0,,Other / unexplained
+2017-04-19,296,-4.1,,Other / unexplained
+2017-05-26,503,4.6,,Other / unexplained
+2017-12-25,137,-6.6,Christmas Day,Bank holiday / Christmas-New Year
+2017-12-26,259,6.1,Boxing Day,Bank holiday / Christmas-New Year
+2018-01-16,435,4.2,,Other / unexplained
+2018-03-01,231,-5.4,,Severe weather (Beast from the East)
+2018-03-02,230,-7.2,,Severe weather (Beast from the East)
+2018-03-03,163,-9.3,,Severe weather (Beast from the East)
+2018-03-04,167,-5.4,,Severe weather (Beast from the East)
+2018-03-31,223,-4.1,,Other / unexplained
+2018-04-02,180,-9.3,Easter Monday,Bank holiday / Christmas-New Year
+2018-04-12,235,-4.1,,Other / unexplained
+2018-04-18,451,5.6,,Other / unexplained
+2018-05-06,364,5.1,,Other / unexplained
+2018-05-08,461,4.9,,Other / unexplained
+2018-06-27,488,4.4,,Other / unexplained
+2018-08-27,208,-6.4,Late Summer Bank Holiday,Bank holiday / Christmas-New Year
+2018-12-25,130,-9.0,Christmas Day,Bank holiday / Christmas-New Year
+2019-01-02,193,-5.1,,Bank holiday / Christmas-New Year
+2019-01-13,176,-4.8,,Other / unexplained
+2019-03-03,192,-4.4,,Other / unexplained
+2019-05-06,195,-5.7,May Day,Bank holiday / Christmas-New Year
+2019-05-27,210,-5.9,Spring Bank Holiday,Bank holiday / Christmas-New Year
+2019-12-25,138,-7.7,Christmas Day,Bank holiday / Christmas-New Year
+2020-02-06,426,5.1,,Other / unexplained
+2020-03-18,195,-4.4,,COVID period
+2020-03-19,196,-5.1,,COVID period
+2020-03-20,206,-4.5,,COVID period
+2020-03-21,175,-4.9,,COVID period
+2020-03-23,171,-7.5,,COVID period
+2020-03-24,99,-12.9,,COVID period
+2020-03-25,104,-14.1,,COVID period
+2020-03-26,96,-13.4,,COVID period
+2020-03-27,113,-12.8,,COVID period
+2020-03-28,55,-20.9,,COVID period
+2020-03-29,46,-20.5,,COVID period
+2020-03-30,58,-19.5,,COVID period
+2020-03-31,99,-13.9,,COVID period
+2020-04-01,78,-18.4,,COVID period
+2020-04-02,89,-13.3,,COVID period
+2020-04-03,81,-15.5,,COVID period
+2020-04-04,84,-16.2,,COVID period
+2020-04-05,78,-12.1,,COVID period
+2020-04-06,98,-11.0,,COVID period
+2020-04-07,110,-10.6,,COVID period
+2020-04-08,88,-14.8,,COVID period
+2020-04-09,113,-11.1,,COVID period
+2020-04-10,108,-11.8,Good Friday,COVID period
+2020-04-11,115,-10.8,,COVID period
+2020-04-12,83,-11.6,,COVID period
+2020-04-13,84,-13.6,Easter Monday,COVID period
+2020-04-14,134,-10.1,,COVID period
+2020-04-15,121,-12.2,,COVID period
+2020-04-16,113,-11.8,,COVID period
+2020-04-17,100,-12.7,,COVID period
+2020-04-18,86,-17.1,,COVID period
+2020-04-19,98,-11.7,,COVID period
+2020-04-20,108,-11.6,,COVID period
+2020-04-21,125,-11.5,,COVID period
+2020-04-22,148,-9.6,,COVID period
+2020-04-23,132,-9.8,,COVID period
+2020-04-24,166,-8.1,,COVID period
+2020-04-25,144,-10.3,,COVID period
+2020-04-26,133,-6.9,,COVID period
+2020-04-27,110,-9.6,,COVID period
+2020-04-28,135,-8.9,,COVID period
+2020-04-29,103,-15.9,,COVID period
+2020-04-30,133,-10.0,,COVID period
+2020-05-01,156,-9.5,,COVID period
+2020-05-02,146,-8.8,,COVID period
+2020-05-03,83,-13.6,,COVID period
+2020-05-04,125,-9.6,,COVID period
+2020-05-05,147,-8.8,,COVID period
+2020-05-06,171,-8.9,,COVID period
+2020-05-07,176,-5.8,,COVID period
+2020-05-08,151,-9.1,May Day,COVID period
+2020-05-09,156,-9.4,,COVID period
+2020-05-10,99,-11.6,,COVID period
+2020-05-11,123,-10.7,,COVID period
+2020-05-12,162,-8.6,,COVID period
+2020-05-13,150,-11.2,,COVID period
+2020-05-14,177,-7.6,,COVID period
+2020-05-15,197,-6.5,,COVID period
+2020-05-16,161,-9.4,,COVID period
+2020-05-17,157,-6.0,,COVID period
+2020-05-18,179,-5.7,,COVID period
+2020-05-19,194,-5.4,,COVID period
+2020-05-21,200,-5.2,,COVID period
+2020-05-22,214,-5.5,,COVID period
+2020-05-23,179,-7.8,,COVID period
+2020-05-26,205,-5.3,,COVID period
+2020-06-03,175,-7.6,,COVID period
+2020-06-04,196,-5.2,,COVID period
+2020-06-05,234,-4.5,,COVID period
+2020-06-06,183,-7.8,,COVID period
+2020-06-07,169,-5.1,,COVID period
+2020-06-08,161,-8.4,,COVID period
+2020-06-09,171,-8.2,,COVID period
+2020-06-10,190,-6.0,,COVID period
+2020-06-11,196,-5.4,,COVID period
+2020-06-12,198,-6.4,,COVID period
+2020-06-13,235,-4.6,,COVID period
+2020-06-14,178,-5.4,,COVID period
+2020-06-15,215,-4.9,,COVID period
+2020-06-16,230,-4.1,,COVID period
+2020-06-21,177,-5.8,,COVID period
+2020-06-27,214,-5.6,,COVID period
+2020-06-28,191,-4.6,,COVID period
+2020-06-29,198,-5.3,,COVID period
+2020-06-30,218,-4.1,,COVID period
+2020-07-01,216,-4.6,,COVID period
+2020-07-03,248,-4.5,,COVID period
+2020-07-07,223,-4.3,,COVID period
+2020-11-04,414,4.5,,COVID period
+2020-11-11,234,-4.3,,COVID period
+2020-11-17,219,-5.6,,COVID period
+2020-11-21,192,-6.0,,COVID period
+2020-11-28,198,-5.5,,COVID period
+2020-11-29,154,-4.8,,COVID period
+2020-12-29,140,-4.7,,COVID period
+2021-01-01,110,-10.1,New Year's Day,COVID period
+2021-01-04,160,-4.7,,COVID period
+2021-01-07,204,-5.0,,COVID period
+2021-01-09,183,-4.4,,COVID period
+2021-01-10,118,-7.3,,COVID period
+2021-01-11,141,-8.1,,COVID period
+2021-01-12,195,-4.8,,COVID period
+2021-01-13,170,-6.9,,COVID period
+2021-01-14,217,-5.4,,COVID period
+2021-01-15,201,-6.9,,COVID period
+2021-01-16,127,-9.7,,COVID period
+2021-01-17,135,-6.9,,COVID period
+2021-01-18,171,-7.3,,COVID period
+2021-01-19,151,-7.7,,COVID period
+2021-01-20,197,-4.1,,COVID period
+2021-01-21,191,-7.1,,COVID period
+2021-01-26,158,-7.2,,COVID period
+2021-01-27,177,-6.0,,COVID period
+2021-01-28,198,-6.5,,COVID period
+2021-01-29,224,-5.2,,COVID period
+2021-01-30,169,-5.8,,COVID period
+2021-01-31,149,-4.6,,COVID period
+2021-02-01,183,-4.7,,COVID period
+2021-02-02,187,-4.9,,COVID period
+2021-02-03,179,-5.8,,COVID period
+2021-02-04,207,-4.5,,COVID period
+2021-02-06,197,-4.1,,COVID period
+2021-02-07,112,-8.9,,COVID period
+2021-02-08,165,-6.1,,COVID period
+2021-02-09,145,-7.6,,COVID period
+2021-02-10,192,-4.5,,COVID period
+2021-02-11,195,-4.9,,COVID period
+2021-02-12,190,-5.5,,COVID period
+2021-02-13,156,-6.8,,COVID period
+2021-02-14,125,-6.9,,COVID period
+2021-02-16,166,-5.3,,COVID period
+2021-02-17,183,-5.0,,COVID period
+2021-02-18,172,-4.4,,COVID period
+2021-02-19,203,-4.6,,COVID period
+2021-02-24,158,-6.9,,COVID period
+2021-02-25,194,-4.8,,COVID period
+2021-03-01,172,-5.9,,COVID period
+2021-03-02,170,-6.4,,COVID period
+2021-03-03,210,-4.3,,COVID period
+2021-03-04,180,-5.3,,COVID period
+2021-03-05,192,-6.3,,COVID period
+2021-03-20,172,-5.0,,COVID period
+2021-03-23,205,-4.5,,COVID period
+2021-03-28,129,-6.0,,COVID period
+2021-04-17,330,4.2,,COVID period
+2021-04-22,386,5.2,,COVID period
+2021-05-03,200,-5.4,May Day,COVID period
+2021-05-27,375,4.7,,COVID period
+2021-05-30,332,6.8,,COVID period
+2021-09-07,398,4.4,,Other / unexplained
+2021-12-26,148,4.2,Boxing Day,Bank holiday / Christmas-New Year
+2022-03-26,357,4.1,,Other / unexplained
+2022-06-03,283,-4.6,Platinum Jubilee of Elizabeth II,Bank holiday / Christmas-New Year
+2022-09-10,247,-4.1,,Other / unexplained
+2022-09-19,141,-8.4,State Funeral of Queen Elizabeth II,Bank holiday / Christmas-New Year
+2022-12-04,178,-4.3,,Other / unexplained
+2022-12-12,194,-5.0,,Other / unexplained
+2022-12-13,235,-4.2,,Other / unexplained
+2023-04-02,231,4.4,,Other / unexplained
+2023-04-10,178,-4.5,Easter Monday,Bank holiday / Christmas-New Year
+2023-05-08,166,-5.6,Coronation of Charles III,Bank holiday / Christmas-New Year
+2023-05-27,350,4.1,,Other / unexplained
+2023-12-21,227,-4.4,,Bank holiday / Christmas-New Year
+2023-12-25,115,-5.0,Christmas Day,Bank holiday / Christmas-New Year
+2023-12-31,164,5.3,,Bank holiday / Christmas-New Year
+2024-04-03,207,-5.3,,Other / unexplained
+2024-06-26,399,4.7,,Other / unexplained
+2024-07-19,405,4.4,,Other / unexplained
+2024-10-27,303,6.0,,Other / unexplained
+2025-01-07,306,4.1,,Other / unexplained
+2025-01-12,144,-4.4,,Other / unexplained
+2025-02-13,208,-4.1,,Other / unexplained
+2025-03-20,354,4.8,,Other / unexplained
+2025-03-31,289,5.5,,Other / unexplained
+2025-04-01,335,6.2,,Other / unexplained
+2025-04-05,350,6.1,,Other / unexplained
+2025-04-06,265,6.0,,Other / unexplained
+2025-04-07,323,6.2,,Other / unexplained
+2025-04-18,197,-6.0,Good Friday,Bank holiday / Christmas-New Year
+2025-04-23,210,-5.4,,Other / unexplained
+2025-04-27,254,5.2,,Other / unexplained
+2025-05-01,355,5.0,,Other / unexplained
+2025-05-05,172,-4.5,May Day,Bank holiday / Christmas-New Year
+2025-07-06,183,-4.6,,Other / unexplained
+2025-10-05,195,-4.7,,Other / unexplained
+2025-12-21,213,4.4,,Bank holiday / Christmas-New Year
+2025-12-27,214,5.2,,Bank holiday / Christmas-New Year
