@@ -1,0 +1,11 @@
+,estimate
+smoothing_level,0.3748
+smoothing_seasonal,0.0056
+initial_level,300.2761
+initial_seasonal.0,0.9838
+initial_seasonal.1,0.9743
+initial_seasonal.2,0.9231
+initial_seasonal.3,0.7289
+initial_seasonal.4,0.8592
+initial_seasonal.5,1.0662
+initial_seasonal.6,1.0
