@@ -1,0 +1,7 @@
+,MAE,MAE,MAPE_pct,MAPE_pct
+model,DHR-ARIMA,Seasonal naive,DHR-ARIMA,Seasonal naive
+week,,,,
+1,106.89,122.92,5.46,6.44
+2,145.39,258.38,7.37,13.35
+3,132.4,203.19,6.71,10.3
+4,110.16,290.19,5.71,16.87
