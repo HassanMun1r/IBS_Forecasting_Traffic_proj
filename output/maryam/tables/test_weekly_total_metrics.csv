@@ -1,0 +1,7 @@
+,MAE,MAE,MAPE_pct,MAPE_pct
+model,4-week seasonal average,SARIMA,4-week seasonal average,SARIMA
+week,,,,
+1,142.46,111.32,7.69,5.68
+2,191.85,221.93,9.87,11.51
+3,128.94,160.94,6.5,8.17
+4,217.17,210.61,12.85,12.31

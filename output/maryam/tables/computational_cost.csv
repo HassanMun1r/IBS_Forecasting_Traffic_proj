@@ -1,0 +1,3 @@
+model,mean fit+forecast time per origin (s),total for 26 origins (s)
+4-week seasonal average,0.0003,0.0073
+SARIMA,2.0551,53.4329

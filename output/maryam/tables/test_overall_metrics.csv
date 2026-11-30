@@ -1,0 +1,3 @@
+model,MAE,RMSE,sMAPE_%,MASE,Bias (mean error),Coverage_80_%,Coverage_95_%,Winkler_95
+4-week seasonal average,34.359,45.043,12.539,0.918,0.602,86.951,96.841,232.239
+SARIMA,34.033,44.294,12.467,0.91,4.056,86.951,97.253,231.227
