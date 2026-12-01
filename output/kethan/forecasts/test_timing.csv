@@ -1,0 +1,53 @@
+origin,fit_s,converged,model,role
+2024-01-01,1.6248435829766095,True,Gradient boosting,test
+2024-01-29,1.6270342920906842,True,Gradient boosting,test
+2024-02-26,1.6441299591679126,True,Gradient boosting,test
+2024-03-25,1.659030457958579,True,Gradient boosting,test
+2024-04-22,1.6552395829930902,True,Gradient boosting,test
+2024-05-20,1.6647844999097288,True,Gradient boosting,test
+2024-06-17,1.6601714580319822,True,Gradient boosting,test
+2024-07-15,1.6707789590582252,True,Gradient boosting,test
+2024-08-12,1.683984624920413,True,Gradient boosting,test
+2024-09-09,1.6856200830079615,True,Gradient boosting,test
+2024-10-07,1.6759816671255976,True,Gradient boosting,test
+2024-11-04,1.69128020782955,True,Gradient boosting,test
+2024-12-02,1.7041533750016242,True,Gradient boosting,test
+2024-12-30,1.7225431250408292,True,Gradient boosting,test
+2025-01-27,1.715555541915819,True,Gradient boosting,test
+2025-02-24,1.733463291078806,True,Gradient boosting,test
+2025-03-24,1.743335000006482,True,Gradient boosting,test
+2025-04-21,1.7225677501410246,True,Gradient boosting,test
+2025-05-19,1.7438627919182181,True,Gradient boosting,test
+2025-06-16,1.7439693750347942,True,Gradient boosting,test
+2025-07-14,1.7360609997995198,True,Gradient boosting,test
+2025-08-11,1.7475224998779595,True,Gradient boosting,test
+2025-09-08,1.7470385418273509,True,Gradient boosting,test
+2025-10-06,1.7417647920083255,True,Gradient boosting,test
+2025-11-03,1.3806515000760555,True,Gradient boosting,test
+2025-12-01,1.3826484170276672,True,Gradient boosting,test
+2024-01-01,0.00031141703948378563,True,Yearly seasonal naive,test
+2024-01-29,0.0002377079799771309,True,Yearly seasonal naive,test
+2024-02-26,0.000223665963858366,True,Yearly seasonal naive,test
+2024-03-25,0.000220458023250103,True,Yearly seasonal naive,test
+2024-04-22,0.00021316600032150745,True,Yearly seasonal naive,test
+2024-05-20,0.00021183397620916367,True,Yearly seasonal naive,test
+2024-06-17,0.00020812498405575752,True,Yearly seasonal naive,test
+2024-07-15,0.000207624863833189,True,Yearly seasonal naive,test
+2024-08-12,0.00020954199135303497,True,Yearly seasonal naive,test
+2024-09-09,0.00020774989388883114,True,Yearly seasonal naive,test
+2024-10-07,0.00020612496882677078,True,Yearly seasonal naive,test
+2024-11-04,0.00021324981935322285,True,Yearly seasonal naive,test
+2024-12-02,0.0002425829879939556,True,Yearly seasonal naive,test
+2024-12-30,0.00021820911206305027,True,Yearly seasonal naive,test
+2025-01-27,0.0003605000674724579,True,Yearly seasonal naive,test
+2025-02-24,0.00041591702029109,True,Yearly seasonal naive,test
+2025-03-24,0.00031879195012152195,True,Yearly seasonal naive,test
+2025-04-21,0.00026350002735853195,True,Yearly seasonal naive,test
+2025-05-19,0.00024004210717976093,True,Yearly seasonal naive,test
+2025-06-16,0.00022379099391400814,True,Yearly seasonal naive,test
+2025-07-14,0.00021579093299806118,True,Yearly seasonal naive,test
+2025-08-11,0.00022400007583200932,True,Yearly seasonal naive,test
+2025-09-08,0.00022420799359679222,True,Yearly seasonal naive,test
+2025-10-06,0.00021645799279212952,True,Yearly seasonal naive,test
+2025-11-03,0.00021262490190565586,True,Yearly seasonal naive,test
+2025-12-01,0.00021437485702335835,True,Yearly seasonal naive,test

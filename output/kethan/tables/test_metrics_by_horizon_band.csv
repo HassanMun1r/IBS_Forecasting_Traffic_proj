@@ -1,0 +1,7 @@
+band,model,MAE,RMSE,sMAPE_%,MASE,Bias (mean error),Coverage_80_%,Coverage_95_%,Winkler_95
+1-7 days,Gradient boosting,24.993,31.29,9.262,0.669,-3.408,80.22,91.209,173.488
+1-7 days,Yearly seasonal naive,32.148,40.596,11.717,0.862,-6.742,84.615,96.154,207.253
+8-14 days,Gradient boosting,30.58,38.277,10.959,0.817,-5.956,62.088,81.868,220.375
+8-14 days,Yearly seasonal naive,36.659,46.53,13.17,0.981,-1.791,77.473,93.956,223.974
+15-28 days,Gradient boosting,29.021,36.312,10.624,0.776,-5.665,66.484,87.363,186.768
+15-28 days,Yearly seasonal naive,34.412,43.923,12.538,0.921,-3.445,79.945,93.681,216.062

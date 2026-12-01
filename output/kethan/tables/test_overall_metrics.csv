@@ -1,0 +1,3 @@
+model,MAE,RMSE,sMAPE_%,MASE,Bias (mean error),Coverage_80_%,Coverage_95_%,Winkler_95
+Gradient boosting,28.404,35.642,10.367,0.759,-5.173,68.819,86.951,191.85
+Yearly seasonal naive,34.408,43.793,12.491,0.921,-3.856,80.495,94.368,215.838
