@@ -1,0 +1,9 @@
+model,MAE,RMSE,sMAPE_%,MASE,Winkler_95,mean rank
+DHR-ARIMA,1,1,1,1,1,1.0
+Gradient boosting,2,2,2,2,2,2.0
+SARIMA,3,4,3,3,4,3.4
+Yearly seasonal naive,5,3,4,5,3,4.0
+4-week seasonal average,4,5,5,4,5,4.6
+ETS,6,6,6,6,6,6.0
+Seasonal naive,7,7,7,7,7,7.0
+Naive,8,8,8,8,8,8.0

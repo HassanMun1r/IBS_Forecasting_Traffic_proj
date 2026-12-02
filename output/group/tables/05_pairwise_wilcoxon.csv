@@ -1,0 +1,4 @@
+comparison,origins won by DHR-ARIMA,Wilcoxon p (one-sided)
+DHR-ARIMA vs ETS,19,0.000648990273475647
+DHR-ARIMA vs SARIMA,18,0.0070032477378845215
+DHR-ARIMA vs Gradient boosting,17,0.218723326921463

@@ -1,0 +1,9 @@
+model,holiday & Christmas days,windows starting just after Christmas,all other days
+DHR-ARIMA,23.9,31.5,28.3
+ETS,88.9,76.5,33.7
+SARIMA,83.1,50.9,30.8
+Gradient boosting,36.1,31.1,27.9
+Seasonal naive,103.6,92.0,37.5
+Naive,46.0,107.0,65.9
+4-week seasonal average,100.3,31.8,32.0
+Yearly seasonal naive,47.6,30.9,34.2

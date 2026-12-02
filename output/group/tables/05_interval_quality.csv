@@ -1,0 +1,9 @@
+model,Coverage_80_%,Coverage_95_%,Winkler_95
+DHR-ARIMA,81.0,95.6,168.5
+ETS,85.4,96.2,275.7
+SARIMA,87.0,97.3,231.2
+Gradient boosting,68.8,87.0,191.8
+Seasonal naive,88.2,96.8,324.4
+Naive,96.4,99.6,588.9
+4-week seasonal average,87.0,96.8,232.2
+Yearly seasonal naive,80.5,94.4,215.8

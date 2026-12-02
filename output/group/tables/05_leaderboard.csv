@@ -1,0 +1,9 @@
+model,MAE,RMSE,sMAPE_%,MASE,Bias (mean error),Coverage_80_%,Coverage_95_%,Winkler_95,member,kind,family,mean fit time per origin (s)
+DHR-ARIMA,28.342,35.581,10.306,0.757,2.382,81.044,95.604,168.519,Hassan,model,Regression with ARIMA errors (Fourier + calendar + COVID),63.59
+Gradient boosting,28.404,35.642,10.367,0.759,-5.173,68.819,86.951,191.85,Kethan,model,Machine learning (histogram gradient boosting),1.673
+SARIMA,34.033,44.294,12.467,0.91,4.056,86.951,97.253,231.227,Maryam,model,Seasonal ARIMA (Box-Jenkins),2.055
+4-week seasonal average,34.359,45.043,12.539,0.918,0.602,86.951,96.841,232.239,Maryam,baseline,Simple benchmark,0.0
+Yearly seasonal naive,34.408,43.793,12.491,0.921,-3.856,80.495,94.368,215.838,Kethan,baseline,Simple benchmark,0.0
+ETS,38.682,50.978,14.26,1.034,4.268,85.44,96.154,275.659,Sher,model,"Exponential smoothing (Holt-Winters, weekly seasonality)",0.061
+Seasonal naive,43.698,59.19,16.347,1.168,6.437,88.187,96.841,324.428,Hassan,baseline,Simple benchmark,0.0
+Naive,68.11,82.946,27.076,1.824,59.168,96.429,99.588,588.944,Sher,baseline,Simple benchmark,0.0

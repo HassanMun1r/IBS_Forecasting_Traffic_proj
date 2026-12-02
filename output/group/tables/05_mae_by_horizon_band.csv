@@ -1,0 +1,4 @@
+band,4-week seasonal average,DHR-ARIMA,ETS,Gradient boosting,Naive,SARIMA,Seasonal naive,Yearly seasonal naive
+1-7 days,31.14,26.12,28.09,24.99,66.07,26.84,34.37,32.15
+8-14 days,34.98,32.22,43.97,30.58,71.18,40.01,46.48,36.66
+15-28 days,35.66,27.51,41.33,29.02,67.59,34.64,46.97,34.41

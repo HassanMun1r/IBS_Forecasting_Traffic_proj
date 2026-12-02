@@ -1,0 +1,5 @@
+,Interpretability,Handles holidays,Mean fit time per origin (s)
+DHR-ARIMA,"High: % effects for each weekday, holiday and COVID period",Yes (explicit dummies),63.59
+ETS,"Medium: smoothing weights, level and weekly factors",No,0.06
+SARIMA,"Medium: ARMA coefficients, hard to explain to non-specialists",No,2.06
+Gradient boosting,"Lower: feature importance only, no direct effect sizes",Yes (holiday features),1.67
