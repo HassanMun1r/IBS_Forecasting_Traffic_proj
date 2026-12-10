@@ -8,7 +8,7 @@ in Great Britain each day, 1 to 28 days ahead, and compare four different kinds 
 The brief asks for some work to be done together and some individually, and the repository follows that split.
 
 - **Together:** one shared notebook for the data exploration, the definition of the forecasting task and the validation and evaluation strategy
-  (`00_group_shared_eda_task_definition.ipynb`), plus a comparison notebook where we discuss the results as a group (`05_group_model_comparison.ipynb`).
+  (`Data loading + Model comparison.ipynb`), plus a comparison notebook where we discuss the results as a group (`Data loading + Model comparison.ipynb`).
 - **Individually:** each member builds, tunes and evaluates one baseline and one model, with a different model type for each person (notebooks `01`-`04`).
 
 `CONTRIBUTIONS.md` sets out exactly who did what.
@@ -29,18 +29,18 @@ The brief asks for some work to be done together and some individually, and the 
 | SARIMA | Maryam | 34.0 | 44.3 | 0.91 | 87% / 97% | 231.2 |
 | ETS | Sher | 38.7 | 51.0 | 1.03 | 85% / 96% | 275.7 |
 
-The four baselines and the full discussion are in `05_group_model_comparison.ipynb` and in the report.
+The four baselines and the full discussion are in `Data loading + Model comparison.ipynb` and in the report.
 
 ## Repository layout
 
 ```
 notebooks/
-  00_group_shared_eda_task_definition.ipynb   shared: EDA, task definition, evaluation strategy
+  Data loading + Model comparison.ipynb       shared: EDA, task definition, evaluation strategy
   01_hassan_dhr_arima.ipynb                   Hassan
   02_sher_ets.ipynb                           Sher
   03_maryam_sarima.ipynb                      Maryam
   04_kethan_gradient_boosting.ipynb           Kethan
-  05_group_model_comparison.ipynb             shared: comparison and group discussion
+  Data loading + Model comparison.ipynb       shared: comparison and group discussion
 src/traffic/        the evaluation code we agreed on (data loaders, rolling-origin backtest, metrics, charts)
 tests/              unit tests for src/traffic
 data/

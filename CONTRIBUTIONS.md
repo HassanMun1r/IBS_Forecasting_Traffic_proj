@@ -25,10 +25,10 @@ These pieces belong to the whole group. Every member reviewed and agreed them.
 
 | File / folder | What it is | Main author |
 |---|---|---|
-| `notebooks/00_group_shared_eda_task_definition.ipynb` | The single shared notebook: EDA, task definition, agreed validation and evaluation strategy | All (section leads above) |
+| `notebooks/Data loading + Model comparison.ipynb` | The single shared notebook: EDA, task definition, agreed validation and evaluation strategy | All (section leads above) |
 | `src/traffic/` | The agreed evaluation code: data loaders, rolling-origin backtest, metrics, standard charts, method registry | Hassan |
 | `tests/test_evaluation.py` | Unit tests for the evaluation code | Hassan |
-| `notebooks/05_group_model_comparison.ipynb` | Side-by-side comparison of all eight methods and the group discussion | All |
+| `notebooks/Data loading + Model comparison.ipynb` | Side-by-side comparison of all eight methods and the group discussion | All |
 | `output/group/` | Figures and tables from the two group notebooks | All |
 | `data/processed/`, `data/README.md` | Processed series and the data licence note | Sher |
 | `README.md`, `requirements.txt`, `CONTRIBUTIONS.md` | Repository documentation | All |
@@ -36,7 +36,7 @@ These pieces belong to the whole group. Every member reviewed and agreed them.
 
 ## Shared EDA notebook, section by section
 
-| Section in `00_group_shared_eda_task_definition.ipynb` | Lead | Why this split |
+| Section in `Data loading + Model comparison.ipynb` | Lead | Why this split |
 |---|---|---|
 | 1. Loading the raw data and 1.1 data-quality checks | Sher | Straightforward data handling: scanning the files, missing values, duplicates |
 | 2. Long-run trend and structural changes, 2.1 provisional 2026 | Maryam | Descriptive plots and two clear findings (CRASH break, reporting lag) |
@@ -83,4 +83,4 @@ figures and tables it creates. In order:
 4. **Kethan:** sections 3.1 and 4 of the shared notebook, with their figures and tables.
 5. **Hassan:** sections 5-9 of the shared notebook, with their figures, tables and `data/processed/backtest_origins.csv`.
 6. **Each member:** their own individual notebook and `output/<name>/`.
-7. **Hassan, after agreeing it together:** `05_group_model_comparison.ipynb` and its figures and tables, the report and this file.
+7. **Hassan, after agreeing it together:** `Data loading + Model comparison.ipynb` and its figures and tables, the report and this file.
