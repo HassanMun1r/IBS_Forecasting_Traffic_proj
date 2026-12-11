@@ -25,5 +25,5 @@ Download these two files from the DfT page above and save them in `data/raw/` wi
 - `dft-road-casualty-statistics-collision-1979-latest-published-year.csv`
 - `dft-road-casualty-statistics-collision-provisional-2026.csv`
 
-You only need them to re-run Sections 1-9 of the shared notebook (`Data loading + Model comparison.ipynb`). The four individual notebooks and the
-model comparison section (Section 10 onwards) only use `processed/` and `output/`, so they run straight from a fresh clone.
+You only need them to re-run the shared notebook (`Data loading + Model comparison.ipynb`). The four individual notebooks and the
+comparison notebook only use `processed/`, so they run straight from a fresh clone.
