@@ -7,8 +7,8 @@ in Great Britain each day, 1 to 28 days ahead, and compare four different kinds 
 
 The brief asks for some work to be done together and some individually, and the repository follows that split.
 
-- **Together:** one shared notebook for the data exploration, task definition, validation and evaluation strategy, and the final group model comparison and discussion
-  (`Data loading + Model comparison.ipynb`).
+- **Together:** one shared notebook for the data exploration, the definition of the forecasting task and the validation and evaluation strategy
+  (`Data loading + Model comparison.ipynb`), plus a comparison notebook where we discuss the results as a group (`Data loading + Model comparison.ipynb`).
 - **Individually:** each member builds, tunes and evaluates one baseline and one model, with a different model type for each person (notebooks `01`-`04`).
 
 `CONTRIBUTIONS.md` sets out exactly who did what.
@@ -29,24 +29,25 @@ The brief asks for some work to be done together and some individually, and the 
 | SARIMA | Maryam | 34.0 | 44.3 | 0.91 | 87% / 97% | 231.2 |
 | ETS | Sher | 38.7 | 51.0 | 1.03 | 85% / 96% | 275.7 |
 
-The four baselines and the full discussion are in Sections 10-11 of `Data loading + Model comparison.ipynb` and in the report.
+The four baselines and the full discussion are in `Data loading + Model comparison.ipynb` and in the report.
 
 ## Repository layout
 
 ```
 notebooks/
-  Data loading + Model comparison.ipynb   shared: EDA, task definition, evaluation strategy, model comparison and discussion
+  Data loading + Model comparison.ipynb       shared: EDA, task definition, evaluation strategy
   01_hassan_dhr_arima.ipynb                   Hassan
   02_sher_ets.ipynb                           Sher
   03_maryam_sarima.ipynb                      Maryam
   04_kethan_gradient_boosting.ipynb           Kethan
+  Data loading + Model comparison.ipynb       shared: comparison and group discussion
 src/traffic/        the evaluation code we agreed on (data loaders, rolling-origin backtest, metrics, charts)
 tests/              unit tests for src/traffic
 data/
   raw/              DfT documentation (raw CSVs are not in git; see data/README.md)
   processed/        daily and weekly series, COVID dates, backtest origins
 output/
-  group/            figures and tables from the shared group notebook
+  group/            figures and tables from the two shared notebooks
   hassan/ sher/ maryam/ kethan/   each member's figures, tables and saved test forecasts
 report/             the written report (Word)
 CONTRIBUTIONS.md    who did what
@@ -58,11 +59,11 @@ CONTRIBUTIONS.md    who did what
 uv venv .venv --python 3.13
 uv pip install --python .venv -r requirements.txt
 .venv/bin/python -m pytest          # checks the shared evaluation code
-.venv/bin/jupyter lab               # run `Data loading + Model comparison.ipynb` (Sections 1-9), then 01-04 in any order, then Sections 10-11
+.venv/bin/jupyter lab               # run 00, then 01-04 in any order, then 05
 ```
 
-Sections 1-9 of `Data loading + Model comparison.ipynb` need the raw collision CSVs in `data/raw/` (see `data/README.md`). Everything else (notebooks `01`-`04` and Section 10 onwards of `Data loading + Model comparison.ipynb`) runs from `data/processed/` and `output/`, so a fresh clone
-can run them straight away. Hassan's notebook takes about 15 minutes because of its tuning, and the others take a minute or two.
+Notebook `00` needs the raw collision CSVs in `data/raw/` (see `data/README.md`). Everything else runs from `data/processed/`, so a fresh clone
+can run notebooks `01`-`05` straight away. Hassan's notebook takes about 15 minutes because of its tuning, and the others take a minute or two.
 The notebooks run fits in parallel with 12 processes. Change `N_JOBS` if your machine has fewer cores.
 
 ## Data licence

@@ -25,10 +25,11 @@ These pieces belong to the whole group. Every member reviewed and agreed them.
 
 | File / folder | What it is | Main author |
 |---|---|---|
-| `notebooks/Data loading + Model comparison.ipynb` | The single shared notebook: EDA, task definition, agreed validation and evaluation strategy, side-by-side comparison of all eight methods, and group discussion | All (section leads above) |
+| `notebooks/Data loading + Model comparison.ipynb` | The single shared notebook: EDA, task definition, agreed validation and evaluation strategy | All (section leads above) |
 | `src/traffic/` | The agreed evaluation code: data loaders, rolling-origin backtest, metrics, standard charts, method registry | Hassan |
 | `tests/test_evaluation.py` | Unit tests for the evaluation code | Hassan |
-| `output/group/` | Figures and tables from the shared group notebook | All |
+| `notebooks/Data loading + Model comparison.ipynb` | Side-by-side comparison of all eight methods and the group discussion | All |
+| `output/group/` | Figures and tables from the two group notebooks | All |
 | `data/processed/`, `data/README.md` | Processed series and the data licence note | Sher |
 | `README.md`, `requirements.txt`, `CONTRIBUTIONS.md` | Repository documentation | All |
 | `report/` Part A and Part C | Group sections of the written report | All |
@@ -47,7 +48,6 @@ These pieces belong to the whole group. Every member reviewed and agreed them.
 | 7. Problem definition | All (drafted by Hassan) | Agreed together |
 | 8. Agreed validation and evaluation strategy | All (implemented by Hassan) | Agreed together, then coded once in `src/traffic/` |
 | 9. Summary of preprocessing | All | |
-| 10. Group model comparison and 11. Group discussion | All | Side-by-side comparison of all eight methods and group discussion |
 
 ## Individual work
 
@@ -70,3 +70,17 @@ and the validation backtest picks the winner.
 **Kethan - gradient boosting** (`04_kethan_gradient_boosting.ipynb`)
 scikit-learn's histogram gradient boosting on calendar, holiday, COVID and lag-28+ features, so one model can forecast all 28 days directly.
 An 8-point grid is tuned on the validation origins, and quantile-loss models provide the intervals.
+
+## Commit plan for the GitHub repository
+
+Each person commits their own files from their own GitHub account. A section of the shared notebook is committed together with the data,
+figures and tables it creates. In order:
+
+1. **Hassan:** the project setup (`README.md`, `requirements.txt`, `pytest.ini`, `.gitignore`, `src/traffic/`, `tests/`, `data/README.md`)
+   and the opening of the shared notebook.
+2. **Sher:** sections 1 and 3 of the shared notebook, with `data/processed/` and the figures and tables those sections create.
+3. **Maryam:** section 2 of the shared notebook, with its figures and tables.
+4. **Kethan:** sections 3.1 and 4 of the shared notebook, with their figures and tables.
+5. **Hassan:** sections 5-9 of the shared notebook, with their figures, tables and `data/processed/backtest_origins.csv`.
+6. **Each member:** their own individual notebook and `output/<name>/`.
+7. **Hassan, after agreeing it together:** `Data loading + Model comparison.ipynb` and its figures and tables, the report and this file.
